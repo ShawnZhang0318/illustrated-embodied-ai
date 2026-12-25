@@ -1,0 +1,23 @@
+name: 内容纠错与阅读反馈
+description: 报告技术错误、来源问题、图解歧义或看不懂的地方。
+title: "[反馈] "
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: 内容位置
+      description: 请给出文章链接、段落或图号。
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题或困惑
+      description: 哪句话不清楚，或哪个结论可能有误？
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依据或改进建议（可选）
+      description: 欢迎附原论文、代码位置或替代表达；没有来源也可以提阅读问题。

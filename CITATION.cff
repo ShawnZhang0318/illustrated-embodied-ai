@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "引用本项目请使用以下信息；涉及具体研究成果时，请同时引用文章列出的原论文。"
+title: "图解具身智能 / Illustrated Embodied AI"
+type: software
+authors:
+  - name: "图解具身智能贡献者"
+repository-code: "https://github.com/ShawnZhang0318/illustrated-embodied-ai"
+url: "https://github.com/ShawnZhang0318/illustrated-embodied-ai"
+license:
+  - CC-BY-SA-4.0
+  - MIT
+abstract: "面向初学者的具身智能图解与技术拆解，关注原理、实验证据和真实边界。"
+keywords:
+  - embodied-ai
+  - robotics
+  - visual-explanations
+  - chinese

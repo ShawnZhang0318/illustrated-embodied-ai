@@ -1,0 +1,21 @@
+name: 选题与图解建议
+description: 推荐值得拆解的论文、系统、范式或基础问题。
+title: "[选题] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 你想弄清什么问题？
+      description: 请尽量给出具体困惑，而不只是模型名称。
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 原始资料（可选）
+      description: 论文、官方项目、代码或演示链接；基础问题可留空。
+  - type: textarea
+    id: contribution
+    attributes:
+      label: 可以怎样参与？（可选）
+      description: 例如读者反馈、核查来源、绘图、写作或技术审阅。
